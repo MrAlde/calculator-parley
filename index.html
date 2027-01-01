@@ -16,12 +16,12 @@
 <div class="setup">
 <label>Nominal taruhan <div class="money-input"><span id="currency-prefix">Rp</span><input id="stake" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value="100000"></div></label>
 <label>Mata uang<select id="currency"><option value="IDR">IDR · Rupiah</option><option value="USD">USD · Dolar</option></select></label>
-<label>Format match baru<select id="default-format"></select></label>
+<label>Format Odds<select id="default-format"></select></label>
 </div>
 <div class="section-title"><h3>Pertandingan <span class="count" id="count">3</span></h3><button id="add" class="button small" type="button">＋ Tambah match</button></div>
-<div class="table-head" aria-hidden="true"><span>No</span><span>Format odds</span><span>Odds</span><span>Hasil partai</span><span>Hasil Odds</span><span></span></div>
+<div class="table-head" aria-hidden="true"><span>No</span><span>Odds</span><span>Hasil partai</span><span>Hasil Odds</span><span></span></div>
 <div id="legs" class="legs"></div>
-<p class="hint">Mengganti format pada match akan mengonversi odds yang valid ke format baru.</p>
+<p class="hint">Format odds berlaku untuk semua pertandingan. Odds valid dikonversi otomatis saat format diganti.</p>
 <div id="error" class="error" role="status" hidden></div>
 </section>
 <aside class="card summary" aria-labelledby="result-heading">
