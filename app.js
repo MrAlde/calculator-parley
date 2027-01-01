@@ -1,6 +1,6 @@
 'use strict';
 const P=window.Parlay,$=id=>document.getElementById(id);
-const currencyInfo={IDR:{symbol:'Rp',digits:0},USD:{symbol:'$',digits:2},KHR:{symbol:'៛',digits:0}};
+const currencyInfo={IDR:{symbol:'Rp',digits:0},USD:{symbol:'$',digits:2}};
 const storageKey='parlaycalc.v1.history';
 let sequence=0,legs=[],history=[],calculated=null;
 const defaultExamples=['1.90','1.85','1.75'];
