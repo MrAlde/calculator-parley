@@ -35,7 +35,11 @@
 </aside>
 </div>
 <section class="card history"><div class="card-head"><div><h2>Riwayat perhitungan</h2><p>Disimpan di browser perangkat ini.</p></div><button id="clear" type="button" class="button secondary small">Hapus riwayat</button></div><div id="history-list"></div></section>
-<details class="rules"><summary>Rumus settlement &amp; batasan perhitungan</summary><div class="rules-body"><p>Semua odds dikonversi ke Decimal (D). Pengali setiap match dikalikan untuk mendapatkan total pembayaran.</p><div class="rule-grid"><div>Menang Full<strong>D</strong></div><div>Menang Setengah<strong>(D + 1) ÷ 2</strong></div><div>Kalah Setengah<strong>0,50</strong></div><div>Draw / Push<strong>1,00</strong></div></div><p>Draw berarti push/void pada taruhan, bukan otomatis skor seri. Pilihan kalah penuh tidak disediakan sesuai rancangan. Mata uang hanya mengubah satuan, bukan kurs. Tidak termasuk pajak, komisi, pembulatan atau aturan khusus penyedia taruhan. Odds tidak menjamin hasil.</p></div></details>
+<section class="rules notes" aria-label="Catatan perhitungan">
+<div class="notes-grid">
+<div><h2>CATATAN</h2><p>Jika menang full, hitungannya akan menjadi sama dengan Odds.</p><p>Jika menang setengah, hitungannya (Odds − 1) / 2 + 1.</p><p>Jika kalah setengah, hitungannya menjadi tetap 0.5.</p><p>Jika Draw / Push, hitungannya menjadi tetap 1 atau tidak dihitung.</p><small>Odds dalam format Decimal setelah konversi.</small></div>
+<div><h2>Rumus Mix Parlay</h2><p>(Hasil perkalian pengali Odds setelah settlement × Jumlah Betting) − Jumlah Betting.</p><p><em>Jika hasil minus, Anda kalah sejumlah hasil yang dikeluarkan.</em></p><p><em>Jika hasil plus, Anda menang sejumlah hasil yang dikeluarkan.</em></p></div>
+</div></section>
 <footer>PARLAYCALC · V1 <span>Tanpa akun atau server</span></footer>
 </main>
 </body></html>
