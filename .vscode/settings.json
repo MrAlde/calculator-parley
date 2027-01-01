@@ -1,3 +1,162 @@
 {
-  "workbench.colorTheme": "Monokai"
+  "workbench.colorTheme": "Monokai",
+  "workbench.colorCustomizations": {
+    "editor.background": "#101321",
+    "editor.foreground": "#FFD1A6",
+    "editorBracketHighlight.foreground1": "#FF79B8",
+    "editorBracketHighlight.foreground2": "#56E5FF",
+    "editorBracketHighlight.foreground3": "#FFE573",
+    "editorBracketHighlight.foreground4": "#A6F477",
+    "editorBracketHighlight.foreground5": "#C79AFF",
+    "editorBracketHighlight.foreground6": "#FFAA6B"
+  },
+  "editor.bracketPairColorization.enabled": true,
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": [
+          "text.html.basic",
+          "source.js",
+          "source.css"
+        ],
+        "settings": {
+          "foreground": "#FFD1A6"
+        }
+      },
+      {
+        "scope": [
+          "punctuation",
+          "meta.tag",
+          "punctuation.definition.tag",
+          "punctuation.definition.tag.begin.html",
+          "punctuation.definition.tag.end.html"
+        ],
+        "settings": {
+          "foreground": "#80B8FF"
+        }
+      },
+      {
+        "scope": [
+          "entity.name.tag",
+          "entity.name.tag.html",
+          "entity.name.tag.css",
+          "keyword",
+          "storage",
+          "storage.type",
+          "keyword.control"
+        ],
+        "settings": {
+          "foreground": "#FF79B8"
+        }
+      },
+      {
+        "scope": [
+          "entity.other.attribute-name",
+          "entity.other.attribute-name.html",
+          "support.type.property-name.css",
+          "support.type.vendored.property-name.css",
+          "support.type.property-name.json",
+          "variable.other.property",
+          "meta.object-literal.key",
+          "variable.other.object.property"
+        ],
+        "settings": {
+          "foreground": "#56E5FF"
+        }
+      },
+      {
+        "scope": [
+          "string",
+          "string.quoted",
+          "string.quoted.double.html",
+          "string.quoted.single.html",
+          "string.template",
+          "punctuation.definition.string",
+          "punctuation.definition.string.begin.html",
+          "punctuation.definition.string.end.html"
+        ],
+        "settings": {
+          "foreground": "#FFE573"
+        }
+      },
+      {
+        "scope": [
+          "entity.name.function",
+          "support.function",
+          "variable.function",
+          "entity.other.attribute-name.class.css",
+          "meta.function-call.js entity.name.function.js"
+        ],
+        "settings": {
+          "foreground": "#A6F477"
+        }
+      },
+      {
+        "scope": [
+          "constant",
+          "constant.numeric",
+          "constant.language",
+          "constant.other.color",
+          "support.constant.color",
+          "entity.other.attribute-name.id.css",
+          "constant.character.entity",
+          "constant.character.escape"
+        ],
+        "settings": {
+          "foreground": "#C79AFF"
+        }
+      },
+      {
+        "scope": [
+          "keyword.operator",
+          "punctuation.separator.key-value",
+          "punctuation.separator.key-value.html",
+          "variable.parameter",
+          "support.constant.property-value.css",
+          "keyword.other.unit"
+        ],
+        "settings": {
+          "foreground": "#FFAA6B"
+        }
+      },
+      {
+        "scope": [
+          "variable",
+          "variable.other.readwrite",
+          "support.variable",
+          "entity.name.type",
+          "entity.name.class",
+          "support.class",
+          "support.type",
+          "markup.inline.raw"
+        ],
+        "settings": {
+          "foreground": "#62F3C4"
+        }
+      },
+      {
+        "scope": [
+          "comment",
+          "punctuation.definition.comment"
+        ],
+        "settings": {
+          "foreground": "#AAC0DD"
+        }
+      }
+    ]
+  },
+  "editor.semanticTokenColorCustomizations": {
+    "enabled": true,
+    "rules": {
+      "variable": "#62F3C4",
+      "property": "#56E5FF",
+      "parameter": "#FFAA6B",
+      "function": "#A6F477",
+      "method": "#A6F477",
+      "class": "#C79AFF",
+      "number": "#C79AFF",
+      "string": "#FFE573",
+      "operator": "#FFAA6B"
+    }
+  }
 }
