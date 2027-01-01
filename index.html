@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c111b"><title>Parlay Calculator — V1</title>
+<link rel="stylesheet" href="style.css">
+<script src="calculator.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header class="topbar"><div class="top-inner"><a class="brand" href="#main"><span class="logo" aria-hidden="true">∑</span><span>PARLAY<span class="brand-accent">CALC</span><small>CALCULATOR V1</small></span></a><span class="header-note"><span class="status-dot"></span> Perhitungan lokal</span></div></header>
+<main id="main" class="container">
+<section class="intro"><div><p class="eyebrow">KALKULATOR SETTLEMENT</p><h1>Parlay Calculator<span>.</span></h1><p>Hitung pembayaran berdasarkan odds dan hasil pertandingan.</p></div><button id="reset" class="button secondary" type="button">↻ Reset</button></section>
+<div class="workspace">
+<section class="card input-card" aria-labelledby="input-heading">
+<div class="card-head"><div><h2 id="input-heading">Detail parlay</h2><p>Masukkan nominal dan hasil setiap pertandingan.</p></div></div>
+<div class="setup">
+<label>Nominal taruhan <div class="money-input"><span id="currency-prefix">Rp</span><input id="stake" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value="100000"></div></label>
+<label>Mata uang<select id="currency"><option value="IDR">IDR · Rupiah</option><option value="USD">USD · Dolar</option><option value="KHR">KHR · Riel</option></select></label>
+<label>Format match baru<select id="default-format"></select></label>
+</div>
+<div class="section-title"><h3>Pertandingan <span class="count" id="count">3</span></h3><button id="add" class="button small" type="button">＋ Tambah match</button></div>
+<div class="table-head" aria-hidden="true"><span>Match</span><span>Format odds</span><span>Odds</span><span>Settlement</span><span>Pengali</span><span></span></div>
+<div id="legs" class="legs"></div>
+<p class="hint">Mengganti format pada match akan mengonversi odds yang valid ke format baru.</p>
+<div id="error" class="error" role="status" hidden></div>
+</section>
+<aside class="card summary" aria-labelledby="result-heading">
+<h2 id="result-heading">Ringkasan hasil</h2>
+<p class="muted">Setelah settlement</p>
+<div class="hero"><span>Total pembayaran</span><div id="payout" class="big-number">—</div><span id="payout-note">Termasuk modal</span></div>
+<div class="metrics"><div><span>Odds awal</span><strong id="initial">—</strong></div><div><span>Total pengali</span><strong id="multiplier">—</strong></div><div><span>Modal</span><strong id="capital">—</strong></div><div><span id="profit-label">Keuntungan bersih</span><strong id="profit">—</strong></div></div>
+<div class="prob"><div><span>Probabilitas tersirat awal</span><strong id="probability">—</strong></div><div class="track"><div id="bar"></div></div><small>100 ÷ odds gabungan; bukan prediksi peluang aktual.</small></div>
+<div class="actions"><button id="save" class="button primary" type="button">Simpan riwayat</button><button id="copy" class="button secondary" type="button">Salin hasil</button></div>
+<div id="feedback" role="status" class="feedback"></div>
+</aside>
+</div>
+<section class="card history"><div class="card-head"><div><h2>Riwayat perhitungan</h2><p>Disimpan di browser perangkat ini.</p></div><button id="clear" type="button" class="button secondary small">Hapus riwayat</button></div><div id="history-list"></div></section>
+<details class="rules"><summary>Rumus settlement &amp; batasan perhitungan</summary><div class="rules-body"><p>Semua odds dikonversi ke Decimal (D). Pengali setiap match dikalikan untuk mendapatkan total pembayaran.</p><div class="rule-grid"><div>Menang Full<strong>D</strong></div><div>Menang Setengah<strong>(D + 1) ÷ 2</strong></div><div>Kalah Setengah<strong>0,50</strong></div><div>Draw / Push<strong>1,00</strong></div></div><p>Draw berarti push/void pada taruhan, bukan otomatis skor seri. Pilihan kalah penuh tidak disediakan sesuai rancangan. Mata uang hanya mengubah satuan, bukan kurs. Tidak termasuk pajak, komisi, pembulatan atau aturan khusus penyedia taruhan. Odds tidak menjamin hasil.</p></div></details>
+<footer>PARLAYCALC · V1 <span>Tanpa akun atau server</span></footer>
+</main>
+</body></html>
